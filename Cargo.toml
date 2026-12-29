@@ -1,6 +1,6 @@
 [package]
 name = "atlas-038-neuralresonatorvst"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Neural modal resonator generated from drawn 2D shapes & materials"
