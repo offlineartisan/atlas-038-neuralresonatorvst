@@ -1,10 +1,16 @@
 # atlas-038-neuralresonatorvst
 
-Neural modal resonator generated from drawn 2D shapes & materials
+**Cast bronze** · Strike a virtual metal plate and vary its material.
+
+![Atlas 038 Cast bronze CLAP editor with Aspect, Material, Friction and Mallet controls](docs/screenshot.png)
+
+[More in Keys and strings](https://github.com/offlineartisan/gedk-atlas#keys-and-strings) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [rodrigodzf/NeuralResonatorVST](https://github.com/rodrigodzf/NeuralResonatorVST) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Neural modal resonator generated from drawn 2D shapes & materials
 
 ## Download (Linux & macOS CLAP)
 
